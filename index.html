@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11142b">
+<title>Класс — домашние задания</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1024;--panel:rgba(255,255,255,.075);--panel2:rgba(255,255,255,.105);--line:rgba(255,255,255,.12);--text:#f7f7ff;--muted:#a8acc8;--purple:#9b8cff;--cyan:#69d7ee;--pink:#f08bd5;--green:#63d8b0;--red:#ff829a;--shadow:0 24px 70px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;color:var(--text);font-family:'DM Sans',system-ui,sans-serif;background:radial-gradient(ellipse at 8% 2%,rgba(131,105,255,.22),transparent 34%),radial-gradient(ellipse at 95% 12%,rgba(80,210,231,.16),transparent 32%),radial-gradient(ellipse at 65% 100%,rgba(228,117,203,.12),transparent 40%),var(--bg);min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}.glass{background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:var(--shadow)}.app-shell{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh;gap:18px;padding:18px}.sidebar{border-radius:26px;padding:22px 16px;display:flex;flex-direction:column;min-height:calc(100vh - 36px);position:sticky;top:18px;height:calc(100vh - 36px)}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 26px}.brand-mark{width:42px;height:42px;border-radius:15px;background:linear-gradient(135deg,#a18bff,#54d8e9);display:grid;place-items:center;color:#16152e;font-family:Manrope;font-size:21px;font-weight:800;box-shadow:0 8px 30px rgba(116,131,255,.35)}.brand-name{font-family:Manrope;font-weight:800;font-size:18px;letter-spacing:.08em}.brand-sub{font-size:11px;color:var(--muted);margin-top:2px}.nav-label{font-size:10px;font-weight:700;letter-spacing:.15em;color:#8187a8;padding:10px 12px}.nav{display:grid;gap:7px}.nav button{background:transparent;border:1px solid transparent;color:#c5c8df;text-align:left;padding:13px 14px;border-radius:14px;display:flex;align-items:center;gap:12px;font-weight:600;transition:.2s}.nav button:hover{background:rgba(255,255,255,.06);color:white}.nav button.active{background:linear-gradient(105deg,rgba(155,140,255,.25),rgba(105,215,238,.10));border-color:rgba(173,162,255,.22);color:white;box-shadow:inset 3px 0 #a797ff}.nav-ico{width:22px;text-align:center;font-size:16px}.side-bottom{margin-top:auto}.side-note{margin:18px 6px;padding:14px;border-radius:16px;background:linear-gradient(145deg,rgba(155,140,255,.14),rgba(105,215,238,.08));border:1px solid rgba(164,163,255,.17);font-size:12px;color:#c7c9e2;line-height:1.55}.profile-chip{display:flex;align-items:center;gap:10px;padding:12px 8px 4px;border-top:1px solid var(--line)}.avatar{width:36px;height:36px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#c1a8ff,#63d9e8);color:#17162e;font-weight:800}.profile-name{font-size:13px;font-weight:700}.profile-role{font-size:11px;color:var(--muted);margin-top:2px}.main{min-width:0;padding:10px 14px 40px}.topbar{display:flex;align-items:center;justify-content:space-between;margin:6px 0 24px;gap:12px}.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#9da4c9;font-weight:700}.page-title{font-family:Manrope;font-size:clamp(25px,3vw,34px);line-height:1.15;font-weight:800;margin:7px 0 0}.top-actions{display:flex;align-items:center;gap:9px}.main-content{max-width:1450px;margin:0 auto}.btn{border:1px solid rgba(255,255,255,.15);border-radius:13px;padding:11px 15px;color:white;background:rgba(255,255,255,.07);font-weight:700;transition:.2s}.btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.12)}.btn.primary{border:0;background:linear-gradient(105deg,#9b8cff,#66cfe7);color:#15152c;box-shadow:0 9px 26px rgba(134,132,255,.25)}.btn.primary:hover{filter:brightness(1.08)}.btn.soft{background:rgba(155,140,255,.13);border-color:rgba(155,140,255,.22);color:#dcd6ff}.btn.danger{color:#ffb1bf;background:rgba(255,91,125,.09);border-color:rgba(255,91,125,.22)}.btn.small{padding:8px 11px;font-size:12px;border-radius:10px}.btn.block{width:100%}.icon-btn{width:36px;height:36px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#e6e5ff}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:18px}.stat{padding:19px;border-radius:20px;position:relative;overflow:hidden}.stat:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;right:-30px;top:-40px;background:var(--glow,rgba(155,140,255,.18));filter:blur(10px)}.stat-label{font-size:12px;color:var(--muted);font-weight:600}.stat-value{font-family:Manrope;font-size:31px;font-weight:800;margin:10px 0 4px}.stat-foot{font-size:11px;color:#9ba1c4}.two-col{grid-template-columns:minmax(0,1.35fr) minmax(280px,.8fr)}.panel{border-radius:22px;padding:20px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.panel-title{font-family:Manrope;font-size:16px;font-weight:800}.muted{color:var(--muted)}.small-text{font-size:12px}.assignment-list,.student-list{display:grid;gap:10px}.assignment-row,.student-row{border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.045);border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;justify-content:space-between}.assignment-row:hover,.student-row:hover{background:rgba(255,255,255,.075)}.row-main{min-width:0;flex:1}.row-title{font-weight:700;font-size:14px;overflow-wrap:anywhere}.row-sub{font-size:11px;color:var(--muted);margin-top:5px}.row-actions{display:flex;gap:7px;align-items:center}.pill{font-size:10px;font-weight:800;padding:5px 9px;border-radius:99px;background:rgba(155,140,255,.14);color:#c9c0ff;border:1px solid rgba(155,140,255,.18);white-space:nowrap}.pill.green{background:rgba(99,216,176,.12);border-color:rgba(99,216,176,.2);color:#8ce8c9}.pill.orange{background:rgba(255,188,115,.12);border-color:rgba(255,188,115,.2);color:#ffd39e}.pill.pink{background:rgba(240,139,213,.12);border-color:rgba(240,139,213,.2);color:#f5b5e3}.progress{height:7px;border-radius:20px;background:rgba(255,255,255,.1);overflow:hidden}.progress>span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#9a8bff,#65d6e8)}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin:8px 0 6px}.empty{padding:28px 16px;text-align:center;border:1px dashed rgba(255,255,255,.14);border-radius:16px;color:var(--muted);font-size:13px}.empty-ico{font-size:27px;margin-bottom:8px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:7px;margin-bottom:13px}.field label{font-size:12px;font-weight:700;color:#c5c8df}.field input,.field textarea,.field select,.control{width:100%;padding:12px 13px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(9,12,31,.46);color:#fff;outline:none}.field input:focus,.field textarea:focus,.field select:focus,.control:focus{border-color:rgba(155,140,255,.65);box-shadow:0 0 0 3px rgba(155,140,255,.1)}.field textarea{min-height:78px;resize:vertical}.field select option{background:#171a35;color:white}.checkbox-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:180px;overflow:auto;padding:3px}.check-card{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.04);font-size:12px}.check-card input{accent-color:#a393ff}.q-card{border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.04);border-radius:16px;padding:14px;margin-bottom:10px}.q-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.q-num{font-size:12px;font-weight:800;color:#b9aeff}.modal-backdrop{position:fixed;inset:0;background:rgba(5,7,20,.72);backdrop-filter:blur(10px);display:grid;place-items:center;padding:18px;z-index:20}.modal{width:min(780px,100%);max-height:92vh;overflow:auto;border-radius:24px;padding:22px;background:rgba(23,26,53,.96);border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 100px rgba(0,0,0,.5)}.modal.large{width:min(960px,100%)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.modal-title{font-family:Manrope;font-size:20px;font-weight:800}.modal-foot{display:flex;justify-content:flex-end;gap:9px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.toast{position:fixed;right:22px;bottom:22px;padding:13px 17px;border-radius:13px;background:#222747;border:1px solid rgba(255,255,255,.16);box-shadow:var(--shadow);z-index:40;font-size:13px;max-width:min(400px,calc(100vw - 40px))}.toast.error{border-color:rgba(255,130,154,.5)}.auth-wrap{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,480px);gap:30px;align-items:center;padding:5vw}.auth-copy{max-width:650px}.auth-logo{display:flex;align-items:center;gap:14px;margin-bottom:45px}.auth-copy h1{font-family:Manrope;font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.05em;margin:20px 0}.gradient-text{background:linear-gradient(100deg,#b7a7ff,#79e0eb,#f0a3d8);-webkit-background-clip:text;background-clip:text;color:transparent}.auth-copy p{font-size:17px;line-height:1.7;color:#b8bdd9;max-width:560px}.feature-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.feature-pills span{padding:9px 12px;border:1px solid rgba(255,255,255,.12);border-radius:99px;background:rgba(255,255,255,.05);font-size:12px;color:#d4d4ee}.auth-card{padding:28px;border-radius:26px}.auth-card h2{font-family:Manrope;font-size:24px;margin:0 0 6px}.auth-card p{color:var(--muted);font-size:13px;margin:0 0 21px}.auth-switch{display:flex;gap:8px;margin-top:16px}.auth-switch button{flex:1}.notice{font-size:12px;color:#c4c6df;line-height:1.55;padding:12px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.04);border-radius:12px;margin:14px 0}.student-question{padding:16px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);margin:12px 0}.student-question h4{margin:0 0 12px;font-size:14px}.choice-list{display:grid;gap:8px}.choice-option{display:flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.1);padding:10px;border-radius:11px;background:rgba(255,255,255,.03);font-size:13px}.choice-option input{accent-color:#a393ff}.answer-display{font-size:12px;background:rgba(10,12,31,.48);padding:10px;border-radius:10px;color:#d4d7f0;white-space:pre-wrap}.hidden{display:none!important}.mobile-brand{display:none}
+@media(max-width:980px){.app-shell{grid-template-columns:1fr;padding:10px}.sidebar{position:relative;top:0;height:auto;min-height:auto;padding:12px 14px}.brand{padding-bottom:10px}.nav-label,.side-note,.profile-chip{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:10px 12px;font-size:12px}.side-bottom{margin:0}.main{padding:4px 4px 30px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two-col{grid-template-columns:1fr}.auth-wrap{grid-template-columns:1fr;padding:24px;gap:20px}.auth-copy h1{font-size:46px}.auth-logo{margin-bottom:24px}}
+@media(max-width:560px){.topbar{align-items:flex-start;flex-direction:column}.top-actions{width:100%}.top-actions .btn{flex:1}.stats{gap:9px}.stat{padding:14px}.stat-value{font-size:25px}.panel{padding:15px}.form-grid{grid-template-columns:1fr}.checkbox-grid{grid-template-columns:1fr}.assignment-row,.student-row{align-items:flex-start}.row-actions{flex-wrap:wrap}.auth-card{padding:21px}.auth-wrap{padding:15px}.auth-copy p{font-size:14px}}
+</style>
+<meta name="theme-color" content="#f5f6fa"><style id="klass-clean-liquid-theme">
+/* K L A S S — restrained liquid-glass system */
+:root {
+  color-scheme: light;
+  --canvas: #f5f6fa !important;
+  --surface: rgba(255,255,255,.82) !important;
+  --surface-solid: #ffffff !important;
+  --surface-soft: #f8f9fc !important;
+  --stroke: rgba(40,52,78,.10) !important;
+  --stroke-strong: #dce1eb !important;
+  --ink: #172033 !important;
+  --ink-2: #3f4b60 !important;
+  --muted: #68758a !important;
+  --accent: #6254a8 !important;
+  --accent-soft: #eeebfa !important;
+  --accent-stroke: #ddd7f3 !important;
+  --good: #28785f !important;
+  --danger: #a94b5c !important;
+  --shadow-soft: 0 8px 28px rgba(25,36,61,.055) !important;
+  font-size: 16px;
+}
+* { -webkit-font-smoothing: antialiased; }
+html, body {
+  min-height: 100%;
+  background: var(--canvas) !important;
+  color: var(--ink) !important;
+}
+body {
+  margin: 0;
+  font-family: "DM Sans", Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 15px !important;
+  line-height: 1.55 !important;
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(116,101,181,.075), transparent 30%),
+    radial-gradient(ellipse at 0% 100%, rgba(91,145,165,.045), transparent 28%),
+    #f5f6fa !important;
+}
+body, body p, body li, body label, body td, body th, body dd, body dt,
+body legend, body figcaption { color: var(--ink-2); }
+body h1, body h2, body h3, body h4, body h5, body h6,
+body strong, body b { color: var(--ink) !important; }
+body h1, body h2, body h3, .page-title, .panel-title, .modal-title {
+  font-family: Manrope, "DM Sans", Inter, sans-serif !important;
+  letter-spacing: -.025em;
+}
+body h1 { font-size: 2rem !important; line-height: 1.15 !important; font-weight: 750 !important; }
+body h2 { font-size: 1.55rem !important; line-height: 1.22 !important; font-weight: 750 !important; }
+body h3 { font-size: 1.18rem !important; line-height: 1.3 !important; font-weight: 700 !important; }
+
+/* Layout and navigation */
+.app-shell {
+  gap: 18px !important;
+  padding: 18px !important;
+  background: transparent !important;
+}
+.sidebar {
+  padding: 20px 14px !important;
+  background: rgba(255,255,255,.76) !important;
+  border: 1px solid rgba(48,61,87,.10) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 8px 30px rgba(25,36,61,.045) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(1.25) !important;
+  backdrop-filter: blur(28px) saturate(1.25) !important;
+}
+.brand { padding: 3px 8px 23px !important; gap: 11px !important; }
+.brand-mark {
+  width: 38px !important; height: 38px !important;
+  border-radius: 12px !important;
+  background: #242a3b !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  font-size: 18px !important;
+}
+.brand-name { color: #182033 !important; font-size: 16px !important; letter-spacing: .12em !important; }
+.brand-sub { color: #7a8497 !important; font-size: 10px !important; letter-spacing: .08em; }
+.nav-label {
+  color: #8791a3 !important;
+  font-size: 10px !important;
+  letter-spacing: .13em !important;
+  padding: 12px 12px 8px !important;
+}
+.nav { gap: 4px !important; }
+.nav button {
+  min-height: 42px !important;
+  padding: 10px 12px !important;
+  border: 1px solid transparent !important;
+  border-radius: 12px !important;
+  background: transparent !important;
+  color: #4a566a !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.nav button:hover {
+  background: rgba(98,84,168,.055) !important;
+  color: #252c40 !important;
+}
+.nav button.active {
+  background: #eeebfa !important;
+  border-color: #e2dcf5 !important;
+  color: #4f438c !important;
+  box-shadow: inset 2px 0 #7062b7 !important;
+}
+.nav-ico { font-size: 15px !important; }
+.side-note {
+  padding: 13px !important;
+  background: #f5f4fb !important;
+  border: 1px solid #e8e5f3 !important;
+  color: #535e73 !important;
+  border-radius: 13px !important;
+}
+.profile-chip { border-top: 1px solid #e8ebf1 !important; }
+.avatar {
+  background: #e8eaf2 !important;
+  color: #313c55 !important;
+  box-shadow: none !important;
+}
+.profile-name { color: #202a3e !important; }
+.profile-role { color: #778398 !important; }
+
+.main { padding: 8px 10px 36px !important; min-width: 0; }
+.topbar { margin: 5px 0 23px !important; }
+.eyebrow {
+  color: #7c8799 !important;
+  font-size: 10px !important;
+  letter-spacing: .14em !important;
+}
+.page-title { color: #182033 !important; font-weight: 750 !important; }
+.main-content { max-width: 1360px !important; }
+
+/* Floating glass surfaces, restrained not glossy */
+.glass, .panel, .stat, .auth-card, .q-card, .assignment-row,
+.student-row, .check-card, .answer-display {
+  background: rgba(255,255,255,.88) !important;
+  color: var(--ink) !important;
+  border: 1px solid rgba(48,61,87,.09) !important;
+  box-shadow: var(--shadow-soft) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(1.15) !important;
+  backdrop-filter: blur(22px) saturate(1.15) !important;
+}
+.panel { padding: 20px !important; border-radius: 18px !important; }
+.stat { padding: 18px !important; border-radius: 17px !important; }
+.stat:after { display: none !important; }
+.stat-label { color: #68758a !important; font-size: 12px !important; font-weight: 600 !important; }
+.stat-value { color: #192238 !important; font-size: 29px !important; font-weight: 750 !important; }
+.stat-foot { color: #778398 !important; font-size: 11px !important; }
+.panel-title { color: #202a3e !important; font-size: 15px !important; font-weight: 750 !important; }
+.panel-head { margin-bottom: 14px !important; }
+.muted, .small-text, .row-sub, .progress-meta { color: #68758a !important; }
+.small-text { font-size: 12px !important; }
+.row-title { color: #202a3e !important; font-size: 14px !important; font-weight: 700 !important; }
+.row-sub { font-size: 12px !important; }
+.assignment-row, .student-row, .q-card { border-radius: 15px !important; }
+.notice {
+  background: #f3f4fa !important;
+  color: #46536a !important;
+  border: 1px solid #e4e7ef !important;
+  border-radius: 12px !important;
+}
+.empty { color: #7b879a !important; }
+
+/* Controls */
+.btn {
+  min-height: 38px !important;
+  padding: 9px 14px !important;
+  border: 1px solid #dce1eb !important;
+  border-radius: 11px !important;
+  background: rgba(255,255,255,.82) !important;
+  color: #334056 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+.btn:hover {
+  background: #f5f4fb !important;
+  border-color: #cec7e9 !important;
+  color: #403875 !important;
+}
+.btn.primary {
+  background: #6254a8 !important;
+  border: 1px solid #6254a8 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 12px rgba(78,66,139,.14) !important;
+}
+.btn.primary:hover { background: #554892 !important; filter: none !important; }
+.btn.soft {
+  background: #f1eff9 !important;
+  border-color: #e1dcf0 !important;
+  color: #564b91 !important;
+}
+.btn.danger {
+  background: #fff7f8 !important;
+  border-color: #f0dce1 !important;
+  color: #a94b5c !important;
+}
+.icon-btn {
+  background: rgba(255,255,255,.8) !important;
+  border-color: #e1e5ed !important;
+  color: #46536a !important;
+}
+.pill { border: 1px solid #e0e4ed !important; }
+.green { background: #edf6f1 !important; color: #28785f !important; }
+.orange { background: #faf4e9 !important; color: #8a6734 !important; }
+.pink { background: #faf0f4 !important; color: #97536e !important; }
+
+/* Forms, labels, fields */
+.field label { color: #354158 !important; font-size: 12px !important; font-weight: 700 !important; }
+input, textarea, select {
+  color: #1d273b !important;
+  background: rgba(255,255,255,.96) !important;
+  border: 1px solid #d8deea !important;
+  border-radius: 10px !important;
+  font: inherit !important;
+  box-shadow: none !important;
+}
+input::placeholder, textarea::placeholder { color: #8a95a8 !important; opacity: 1 !important; }
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid rgba(98,84,168,.13) !important;
+  border-color: #897dbb !important;
+  box-shadow: 0 0 0 1px #897dbb !important;
+}
+.check-card {
+  background: #fff !important;
+  border: 1px solid #e0e4ed !important;
+  color: #3c485e !important;
+  box-shadow: none !important;
+}
+input[type=checkbox], input[type=radio] { accent-color: #6254a8; }
+.q-card-edit { background: #fbfbfd !important; border-color: #e3e7ef !important; }
+.q-num { color: #7c6faf !important; }
+.q-options-wrap label, .q-answer, .q-acceptable, .q-explanation { color: #354158 !important; }
+
+/* Assignment content and progress */
+.choice-option {
+  background: #fff !important;
+  border: 1px solid #e0e4ed !important;
+  border-radius: 11px !important;
+  color: #344158 !important;
+}
+.choice-option:hover { background: #f5f3fb !important; border-color: #cfc7e8 !important; }
+.choice-option.active, .choice-option.selected {
+  background: #f0edfa !important;
+  border-color: #bdb3df !important;
+  color: #51458d !important;
+}
+.progress { background: #eceff4 !important; border-radius: 999px !important; }
+.progress span { background: #7568b3 !important; border-radius: 999px !important; }
+.grade-correct { color: #28785f !important; }
+.grade-feedback { color: #5b667b !important; }
+.answer-display { color: #334056 !important; }
+
+/* Dialogs and authentication */
+.modal-backdrop { background: rgba(22,29,44,.34) !important; backdrop-filter: blur(7px) !important; }
+.modal {
+  background: rgba(255,255,255,.96) !important;
+  color: #1d273b !important;
+  border: 1px solid rgba(43,54,78,.12) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 70px rgba(24,34,55,.16) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(1.2) !important;
+  backdrop-filter: blur(26px) saturate(1.2) !important;
+}
+.modal-title { color: #1d273b !important; }
+.modal-head { border-bottom-color: #e9ecf2 !important; }
+.modal-foot { border-top-color: #e9ecf2 !important; }
+.auth-wrap {
+  background:
+    radial-gradient(ellipse at 85% 4%, rgba(114,98,177,.10), transparent 35%),
+    #f5f6fa !important;
+}
+.auth-copy h1, .auth-copy p { color: #1c263b !important; }
+.auth-copy p { color: #58657a !important; }
+.auth-card { border-radius: 20px !important; padding: 27px !important; }
+.gradient-text { color: #6254a8 !important; background: none !important; -webkit-text-fill-color: #6254a8 !important; }
+.feature-pills span { background: rgba(255,255,255,.78) !important; border: 1px solid #e2e6ef !important; color: #4f5b71 !important; }
+.auth-switch { background: #f0f2f7 !important; border-radius: 12px !important; padding: 4px !important; }
+.auth-switch .btn.soft { background: #fff !important; box-shadow: 0 2px 7px rgba(30,40,65,.06) !important; color: #3c4560 !important; }
+.toast { background: #202a3e !important; color: #fff !important; box-shadow: 0 8px 26px rgba(23,32,51,.18) !important; }
+
+/* Responsive */
+@media(max-width:900px) {
+  .app-shell { gap: 12px !important; padding: 12px !important; }
+  .sidebar { border-radius: 18px !important; }
+  .main { padding: 6px 4px 28px !important; }
+}
+@media(max-width:680px) {
+  body { font-size: 15px !important; }
+  .app-shell { padding: 10px !important; gap: 10px !important; }
+  .sidebar { padding: 12px 9px !important; }
+  .main { padding: 5px 2px 26px !important; }
+  .panel { padding: 16px !important; }
+  .stat { padding: 15px !important; }
+  body h1 { font-size: 1.7rem !important; }
+  body h2 { font-size: 1.4rem !important; }
+}
+</style></head>
+<body>
+<div id="app"></div><div id="modalRoot"></div><div id="toastRoot"></div>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2.120.0";
+
+const SUPABASE_URL = "https://jaccuduczokhtmfhcbot.supabase.co";
+const SUPABASE_KEY = "sb_publishable__cSPWeutX1Xk_hMbu7J-mA_sF7AoINX";
+const db = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+let session = null, user = null, profile = null, activeTab = "overview";
+let teacherData = {students:[],assignments:[],recipients:[],questions:[],submissions:[],answers:[]};
+let studentData = {student:null,assignments:[],questions:[],submissions:[],answers:[]};
+let builderQuestions = [];
+let authMode = "login";
+let busy = false;
+
+const app = document.getElementById("app");
+const modalRoot = document.getElementById("modalRoot");
+
+function esc(value){return String(value??"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function notify(message,type){const root=document.getElementById("toastRoot");root.innerHTML='<div class="toast '+(type==="error"?"error":"")+'">'+esc(message)+'</div>';setTimeout(()=>{root.innerHTML=""},4200)}
+function fail(error){console.error(error);notify(error?.message||String(error)||"Что-то пошло не так","error")}
+function dateText(value){if(!value)return "Без срока";const d=new Date(value);return d.toLocaleDateString("ru-RU",{day:"numeric",month:"short",year:"numeric"})}
+function makeCode(){return "KLS-"+Math.random().toString(36).slice(2,8).toUpperCase()}
+function responseText(value){if(value===null||value===undefined)return "";if(typeof value==="string")return value;if(typeof value==="number"||typeof value==="boolean")return String(value);if(value.value!==undefined)return String(value.value);return JSON.stringify(value)}
+function setBusy(form,yes){if(!form)return;form.querySelectorAll("button[type=submit]").forEach(b=>{b.disabled=yes;b.dataset.old=b.textContent;if(yes)b.textContent="Сохраняю…";else if(b.dataset.old)b.textContent=b.dataset.old})}
+
+function openModal(title,body,options){
+  const large=options&&options.large;
+  modalRoot.innerHTML='<div class="modal-backdrop" id="modalBackdrop"><div class="modal '+(large?"large":"")+'" role="dialog" aria-modal="true"><div class="modal-head"><div class="modal-title">'+title+'</div><button class="icon-btn" id="modalClose" aria-label="Закрыть">✕</button></div>'+body+'</div></div>';
+  document.getElementById("modalClose").onclick=closeModal;
+  document.getElementById("modalBackdrop").addEventListener("click",e=>{if(e.target.id==="modalBackdrop")closeModal()});
+}
+function closeModal(){modalRoot.innerHTML=""}
+
+function renderAuth(){
+  app.innerHTML='<div class="auth-wrap"><section class="auth-copy"><div class="auth-logo"><div class="brand-mark">К</div><div><div class="brand-name">КЛАСС</div><div class="brand-sub">ПЛАТФОРМА ДЛЯ ОБУЧЕНИЯ</div></div></div><div class="eyebrow">YOUR TEACHING WORKSPACE</div><h1>Домашние задания.<br><span class="gradient-text">Без хаоса.</span></h1><p>Одна понятная система для преподавателя и учеников: выдавай задания, проверяй ответы и следи за прогрессом в одном месте.</p><div class="feature-pills"><span>✦ Ученики и группы</span><span>✦ Умный импорт файлов</span><span>✦ Проверка и прогресс</span></div></section><section class="auth-card glass"><h2>'+(authMode==="login"?"С возвращением":"Создать аккаунт")+'</h2><p>'+(authMode==="login"?"Войди, чтобы продолжить работу":"Зарегистрируйся с email и паролем")+'</p><form id="authForm">'+(authMode==="signup"?'<div class="field"><label>Как тебя зовут</label><input id="authName" required placeholder="Имя и фамилия"></div>':'')+'<div class="field"><label>Email</label><input id="authEmail" type="email" required autocomplete="email" placeholder="name@example.com"></div><div class="field"><label>Пароль</label><input id="authPassword" type="password" minlength="8" required autocomplete="'+(authMode==="login"?"current-password":"new-password")+'" placeholder="Не менее 8 символов"></div><button class="btn primary block" type="submit">'+(authMode==="login"?"Войти":"Зарегистрироваться")+'</button></form><div class="auth-switch"><button class="btn '+(authMode==="login"?"soft":"")+'" id="showLogin">Войти</button><button class="btn '+(authMode==="signup"?"soft":"")+'" id="showSignup">Регистрация</button></div><div class="notice">После регистрации преподаватель активирует аккаунт одноразовым кодом настройки. Ученики подключаются по индивидуальному коду, который выдаёт преподаватель.</div></section></div>';
+  document.getElementById("showLogin").onclick=()=>{authMode="login";renderAuth()};
+  document.getElementById("showSignup").onclick=()=>{authMode="signup";renderAuth()};
+  document.getElementById("authForm").onsubmit=async e=>{
+    e.preventDefault();const form=e.currentTarget;setBusy(form,true);
+    try{
+      const email=document.getElementById("authEmail").value.trim();
+      const password=document.getElementById("authPassword").value;
+      if(authMode==="signup"){
+        const fullName=document.getElementById("authName").value.trim();
+        const {data,error}=await db.auth.signUp({email,password,options:{data:{full_name:fullName}}});
+        if(error)throw error;
+        if(data.session){session=data.session;user=session.user;await boot()}else{notify("Аккаунт создан. Подтверди email по письму, затем войди в систему.");authMode="login";renderAuth()}
+      }else{
+        const {data,error}=await db.auth.signInWithPassword({email,password});
+        if(error)throw error;session=data.session;user=data.user;await boot();
+      }
+    }catch(err){fail(err)}finally{setBusy(form,false)}
+  };
+}
+
+function renderPending(){
+  app.innerHTML='<div class="auth-wrap"><section class="auth-copy"><div class="auth-logo"><div class="brand-mark">К</div><div><div class="brand-name">КЛАСС</div><div class="brand-sub">АКТИВАЦИЯ ПРОФИЛЯ</div></div></div><div class="eyebrow">ONE MORE STEP</div><h1>Почти готово.<br><span class="gradient-text">Выбери свою роль.</span></h1><p>Преподаватель активирует аккаунт одноразовым кодом. Ученику нужен код приглашения от преподавателя.</p></section><section class="auth-card glass"><h2>Настройка аккаунта</h2><p>Вошли как '+esc(user.email||"")+'</p><form id="teacherClaim"><div class="field"><label>Имя преподавателя</label><input id="teacherFullName" required value="'+esc(user.user_metadata?.full_name||"")+'" placeholder="Имя и фамилия"></div><div class="field"><label>Одноразовый код преподавателя</label><input id="teacherToken" required placeholder="KLS-HT-…"></div><button class="btn primary block" type="submit">Активировать кабинет преподавателя</button></form><div class="notice">Код настройки одноразовый и выдаётся владельцу платформы. Не публикуй его и не пересылай ученикам.</div><div style="height:1px;background:var(--line);margin:18px 0"></div><form id="studentClaim"><div class="field"><label>Имя ученика</label><input id="studentFullName" required value="'+esc(user.user_metadata?.full_name||"")+'" placeholder="Имя и фамилия"></div><div class="field"><label>Код приглашения от преподавателя</label><input id="studentCode" required placeholder="KLS-XXXXXX"></div><button class="btn block" type="submit">Подключиться как ученик</button></form><button class="btn block" id="logoutPending" style="margin-top:12px">Выйти</button></section></div>';
+  document.getElementById("teacherClaim").onsubmit=async e=>{
+    e.preventDefault();const f=e.currentTarget;setBusy(f,true);
+    try{const {error}=await db.rpc("claim_teacher_setup",{p_token:document.getElementById("teacherToken").value.trim(),p_full_name:document.getElementById("teacherFullName").value.trim()});if(error)throw error;notify("Кабинет преподавателя активирован");await boot()}catch(err){fail(err)}finally{setBusy(f,false)}
+  };
+  document.getElementById("studentClaim").onsubmit=async e=>{
+    e.preventDefault();const f=e.currentTarget;setBusy(f,true);
+    try{const {error}=await db.rpc("claim_student",{p_join_code:document.getElementById("studentCode").value.trim(),p_full_name:document.getElementById("studentFullName").value.trim()});if(error)throw error;notify("Кабинет ученика подключён");await boot()}catch(err){fail(err)}finally{setBusy(f,false)}
+  };
+  document.getElementById("logoutPending").onclick=async()=>{await db.auth.signOut();session=null;user=null;profile=null;renderAuth()};
+}
+
+async function boot(){
+  if(!session){const {data}=await db.auth.getSession();session=data.session;user=session?.user}
+  if(!session||!user){renderAuth();return}
+  const {data,error}=await db.from("profiles").select("*").eq("user_id",user.id).maybeSingle();
+  if(error)throw error;profile=data;
+  if(!profile||profile.role==="pending"){renderPending();return}
+  if(profile.role==="teacher"){await loadTeacherData();renderTeacher();return}
+  if(profile.role==="student"){await loadStudentData();renderStudent();return}
+  renderPending();
+}
+async function loadTeacherData(){
+  const [s,a,r,sub]=await Promise.all([
+    db.from("students").select("*").order("created_at",{ascending:false}),
+    db.from("assignments").select("*").order("created_at",{ascending:false}),
+    db.from("assignment_students").select("*"),
+    db.from("submissions").select("*")
+  ]);
+  if(s.error)throw s.error;if(a.error)throw a.error;if(r.error)throw r.error;if(sub.error)throw sub.error;
+  const ids=(a.data||[]).map(x=>x.id);
+  let q=[],ans=[];
+  if(ids.length){const qr=await db.from("questions").select("*").in("assignment_id",ids).order("position");if(qr.error)throw qr.error;q=qr.data||[]}
+  const subIds=(sub.data||[]).map(x=>x.id);
+  if(subIds.length){const ar=await db.from("answers").select("*").in("submission_id",subIds);if(ar.error)throw ar.error;ans=ar.data||[]}
+  teacherData={students:s.data||[],assignments:a.data||[],recipients:r.data||[],questions:q,submissions:sub.data||[],answers:ans};
+}
+async function loadStudentData(){
+  const st=await db.from("students").select("*").eq("profile_id",user.id).maybeSingle();if(st.error)throw st.error;
+  if(!st.data)throw new Error("Профиль ученика не найден. Обратись к преподавателю.");
+  const student=st.data;
+  const rec=await db.from("assignment_students").select("*").eq("student_id",student.id);if(rec.error)throw rec.error;
+  const ids=(rec.data||[]).map(x=>x.assignment_id);
+  let assignments=[],questions=[],submissions=[],answers=[];
+  if(ids.length){
+    const ar=await db.from("assignments").select("*").in("id",ids).order("created_at",{ascending:false});if(ar.error)throw ar.error;assignments=ar.data||[];
+    const qr=await db.from("questions").select("*").in("assignment_id",ids).order("position");if(qr.error)throw qr.error;questions=qr.data||[];
+    const sr=await db.from("submissions").select("*").eq("student_id",student.id);if(sr.error)throw sr.error;submissions=sr.data||[];
+    const subIds=submissions.map(x=>x.id);
+    if(subIds.length){const an=await db.from("answers").select("*").in("submission_id",subIds);if(an.error)throw an.error;answers=an.data||[]}
+  }
+  studentData={student,assignments,questions,submissions,answers};
+}
+
+function renderTeacher(){
+  const tabs=[["overview","◫","Обзор"],["students","♙","Ученики"],["homeworks","▤","Домашние задания"]];
+  app.innerHTML='<div class="app-shell"><aside class="sidebar glass"><div class="brand"><div class="brand-mark">К</div><div><div class="brand-name">КЛАСС</div><div class="brand-sub">TEACHER SPACE</div></div></div><div class="nav-label">РАБОЧЕЕ ПРОСТРАНСТВО</div><nav class="nav">'+tabs.map(t=>'<button data-tab="'+t[0]+'" class="'+(activeTab===t[0]?"active":"")+'"><span class="nav-ico">'+t[1]+'</span>'+t[2]+'</button>').join("")+'</nav><div class="side-bottom"><div class="side-note">Твоя учебная мастерская. Создавай задания, выдавай их ученикам и отслеживай результат.</div><div class="profile-chip"><div class="avatar">'+esc((profile.full_name||"П").slice(0,1).toUpperCase())+'</div><div><div class="profile-name">'+esc(profile.full_name||"Преподаватель")+'</div><div class="profile-role">Преподаватель</div></div></div></div></aside><main class="main"><div class="main-content"><header class="topbar"><div><div class="eyebrow">ПАНЕЛЬ ПРЕПОДАВАТЕЛЯ</div><h1 class="page-title">'+({overview:"Хорошего дня!",students:"Твои ученики",homeworks:"Домашние задания"}[activeTab]||"Класс")+'</h1></div><div class="top-actions">'+(activeTab==="homeworks"?'<button class="btn primary" id="newAssignment">＋ Создать домашку</button>':activeTab==="students"?'<button class="btn primary" id="newStudent">＋ Добавить ученика</button>':'<button class="btn primary" id="quickAssignment">＋ Новая домашка</button>')+'<button class="btn" id="logoutBtn">Выйти</button></div></header><section id="mainContent"></section></div></main></div>';
+  app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;renderTeacher()});
+  document.getElementById("logoutBtn").onclick=async()=>{await db.auth.signOut();session=null;user=null;profile=null;renderAuth()};
+  const openNew=()=>openAssignmentBuilder();
+  ["newAssignment","quickAssignment"].forEach(id=>{const el=document.getElementById(id);if(el)el.onclick=openNew});
+  const ns=document.getElementById("newStudent");if(ns)ns.onclick=openStudentModal;
+  renderTeacherContent();
+}
+function renderTeacherContent(){
+  const root=document.getElementById("mainContent");if(!root)return;
+  if(activeTab==="overview"){renderOverview(root);return}
+  if(activeTab==="students"){renderStudents(root);return}
+  renderHomeworks(root);
+}
+function getAssignmentQuestionCount(id){return teacherData.questions.filter(q=>q.assignment_id===id).length}
+function getStudentProgress(assignmentId,studentId){
+  const submission=teacherData.submissions.find(s=>s.assignment_id===assignmentId&&s.student_id===studentId);
+  const qs=teacherData.questions.filter(q=>q.assignment_id===assignmentId);
+  const answers=submission?teacherData.answers.filter(a=>a.submission_id===submission.id):[];
+  const done=answers.filter(a=>a.response!==null&&a.response!==undefined&&responseText(a.response).trim()!=="").length;
+  return {submission,done,total:qs.length,percent:qs.length?Math.round(done/qs.length*100):0};
+}
+function renderOverview(root){
+  const students=teacherData.students.length,works=teacherData.assignments.length;
+  const published=teacherData.assignments.filter(a=>a.status==="published").length;
+  const waiting=teacherData.submissions.filter(s=>s.status==="submitted").length;
+  const checked=teacherData.submissions.filter(s=>s.status==="checked").length;
+  const recent=teacherData.assignments.slice(0,5);
+  root.innerHTML='<div class="grid stats"><div class="stat glass" style="--glow:rgba(155,140,255,.2)"><div class="stat-label">УЧЕНИКИ</div><div class="stat-value">'+students+'</div><div class="stat-foot">в твоём кабинете</div></div><div class="stat glass" style="--glow:rgba(105,215,238,.2)"><div class="stat-label">ДОМАШНИЕ РАБОТЫ</div><div class="stat-value">'+works+'</div><div class="stat-foot">'+published+' опубликовано</div></div><div class="stat glass" style="--glow:rgba(240,139,213,.2)"><div class="stat-label">ЖДУТ ПРОВЕРКИ</div><div class="stat-value">'+waiting+'</div><div class="stat-foot">отправлено учениками</div></div><div class="stat glass" style="--glow:rgba(99,216,176,.2)"><div class="stat-label">ПРОВЕРЕНО</div><div class="stat-value">'+checked+'</div><div class="stat-foot">завершённых проверок</div></div></div><div class="grid two-col"><section class="panel glass"><div class="panel-head"><div><div class="panel-title">Последние домашние работы</div><div class="small-text muted">Что сейчас происходит в классе</div></div><button class="btn small" id="allHomeworks">Все задания</button></div><div class="assignment-list">'+(recent.length?recent.map(a=>assignmentRow(a)).join(""):'<div class="empty"><div class="empty-ico">✦</div>Пока нет домашних работ.<br>Создай первую — это займёт пару минут.</div>')+'</div></section><section class="panel glass"><div class="panel-head"><div><div class="panel-title">Быстрый старт</div><div class="small-text muted">Самые частые действия</div></div></div><div class="grid" style="gap:10px"><button class="btn soft" id="quickAddStudent">＋ Добавить ученика</button><button class="btn soft" id="quickAddHomework">＋ Создать домашнюю работу</button><div class="notice" style="margin:5px 0 0">Поддерживается импорт материалов из Word, PDF, Excel, CSV и JSON. Загрузи файл прямо в конструкторе домашки.</div></div></section></div>';
+  document.getElementById("allHomeworks").onclick=()=>{activeTab="homeworks";renderTeacher()};
+  document.getElementById("quickAddStudent").onclick=openStudentModal;
+  document.getElementById("quickAddHomework").onclick=openAssignmentBuilder;
+  root.querySelectorAll("[data-open-assignment]").forEach(b=>b.onclick=()=>openAssignmentDetails(b.dataset.openAssignment));
+}
+function assignmentRow(a){
+  const recipients=teacherData.recipients.filter(r=>r.assignment_id===a.id).length;
+  const qs=getAssignmentQuestionCount(a.id);
+  const tag=a.status==="published"?'<span class="pill green">Выдано</span>':a.status==="archived"?'<span class="pill pink">Архив</span>':'<span class="pill orange">Черновик</span>';
+  return '<div class="assignment-row"><div class="row-main"><div class="row-title">'+esc(a.title)+'</div><div class="row-sub">'+qs+' заданий · '+recipients+' учеников · '+dateText(a.due_at)+'</div></div>'+tag+'<div class="row-actions"><button class="btn small" data-open-assignment="'+a.id+'">Открыть</button></div></div>';
+}
+function renderStudents(root){
+  root.innerHTML='<section class="panel glass"><div class="panel-head"><div><div class="panel-title">Все ученики</div><div class="small-text muted">Коды приглашения можно отправить ученику лично</div></div><button class="btn primary small" id="addStudentAgain">＋ Добавить</button></div><div class="student-list">'+(teacherData.students.length?teacherData.students.map(s=>'<div class="student-row"><div class="avatar">'+esc((s.name||"У").slice(0,1).toUpperCase())+'</div><div class="row-main"><div class="row-title">'+esc(s.name)+'</div><div class="row-sub">'+esc(s.email||"Email не указан")+' · '+(s.profile_id?'<span style="color:#81e6c1">Аккаунт подключён</span>':'<span style="color:#ffcf9b">Ожидает подключения</span>')+'</div></div><div class="row-actions">'+(!s.profile_id?'<button class="btn small soft" data-copy-code="'+esc(s.join_code)+'">Код '+esc(s.join_code)+'</button>':'<span class="pill green">Активен</span>')+'<button class="btn small danger" data-delete-student="'+s.id+'">Удалить</button></div></div>').join(""):'<div class="empty"><div class="empty-ico">♙</div>Список пока пуст.<br>Добавь первого ученика.</div>')+'</div></section>';
+  document.getElementById("addStudentAgain").onclick=openStudentModal;
+  root.querySelectorAll("[data-copy-code]").forEach(b=>b.onclick=()=>copyText(b.dataset.copyCode));
+  root.querySelectorAll("[data-delete-student]").forEach(b=>b.onclick=()=>deleteStudent(b.dataset.deleteStudent));
+}
+function renderHomeworks(root){
+  root.innerHTML='<section class="panel glass"><div class="panel-head"><div><div class="panel-title">Все домашние работы</div><div class="small-text muted">Прогресс отображается по каждому ученику</div></div><button class="btn primary small" id="createHomeworkAgain">＋ Создать</button></div><div class="assignment-list">'+(teacherData.assignments.length?teacherData.assignments.map(a=>{
+    const recipients=teacherData.recipients.filter(r=>r.assignment_id===a.id);
+    const total=getAssignmentQuestionCount(a.id);
+    return '<div class="q-card"><div class="panel-head"><div><div class="row-title">'+esc(a.title)+'</div><div class="row-sub">'+total+' заданий · '+recipients.length+' учеников · '+dateText(a.due_at)+'</div></div><div class="row-actions">'+(a.status==="published"?'<span class="pill green">Выдано</span>':'<span class="pill orange">Черновик</span>')+'<button class="btn small" data-homework-detail="'+a.id+'">Подробнее</button><button class="btn small danger" data-delete-assignment="'+a.id+'">Удалить</button></div></div>'+(recipients.length?recipients.map(r=>{
+      const s=teacherData.students.find(x=>x.id===r.student_id);if(!s)return "";
+      const p=getStudentProgress(a.id,s.id);
+      const status=p.submission?.status==="checked"?"Проверено":p.submission?.status==="submitted"?"На проверке":p.percent===100?"Готово":p.done?"В процессе":"Не начато";
+      return '<div style="margin:12px 0 8px"><div class="progress-meta"><span>'+esc(s.name)+' · '+status+'</span><b>'+p.percent+'%</b></div><div class="progress"><span style="width:'+p.percent+'%"></span></div></div>';
+    }).join(""):'<div class="small-text muted">Пока никому не назначено</div>')+'</div>';
+  }).join(""):'<div class="empty"><div class="empty-ico">▤</div>Здесь появятся домашние работы.</div>')+'</div></section>';
+  document.getElementById("createHomeworkAgain").onclick=openAssignmentBuilder;
+  root.querySelectorAll("[data-homework-detail]").forEach(b=>b.onclick=()=>openAssignmentDetails(b.dataset.homeworkDetail));
+  root.querySelectorAll("[data-delete-assignment]").forEach(b=>b.onclick=()=>deleteAssignment(b.dataset.deleteAssignment));
+}
+function openStudentModal(){
+  openModal("Добавить ученика",'<form id="studentForm"><div class="field"><label>Имя ученика</label><input id="studentName" required placeholder="Например, Анна"></div><div class="field"><label>Email (необязательно)</label><input id="studentEmail" type="email" placeholder="anna@example.com"></div><div class="notice">После добавления появится индивидуальный код приглашения. Отправь его ученику — он зарегистрируется и введёт код в своём кабинете.</div><div class="modal-foot"><button type="button" class="btn" data-close>Отмена</button><button type="submit" class="btn primary">Добавить ученика</button></div></form>');
+  modalRoot.querySelector("[data-close]").onclick=closeModal;
+  document.getElementById("studentForm").onsubmit=async e=>{
+    e.preventDefault();const f=e.currentTarget;setBusy(f,true);
+    try{const code=makeCode();const {error}=await db.from("students").insert({teacher_id:user.id,name:document.getElementById("studentName").value.trim(),email:document.getElementById("studentEmail").value.trim()||null,join_code:code});if(error)throw error;closeModal();await loadTeacherData();renderTeacher();notify("Ученик добавлен. Код: "+code)}
+    catch(err){fail(err)}finally{setBusy(f,false)}
+  };
+}
+async function deleteStudent(id){
+  const s=teacherData.students.find(x=>x.id===id);if(!s)return;
+  if(!confirm("Удалить ученика «"+s.name+"»? Его ответы и назначенные работы также будут удалены."))return;
+  try{const {error}=await db.from("students").delete().eq("id",id);if(error)throw error;await loadTeacherData();renderTeacher();notify("Ученик удалён")}catch(err){fail(err)}
+}
+async function deleteAssignment(id){
+  const a=teacherData.assignments.find(x=>x.id===id);if(!a)return;
+  if(!confirm("Удалить домашнюю работу «"+a.title+"» вместе с ответами?"))return;
+  try{const {error}=await db.from("assignments").delete().eq("id",id);if(error)throw error;await loadTeacherData();renderTeacher();notify("Домашняя работа удалена")}catch(err){fail(err)}
+}
+async function copyText(text){try{await navigator.clipboard.writeText(text);notify("Скопировано")}catch(e){notify(text)}}
+
+function blankQuestion(){return {type:"gap",prompt:"",options:[],answer:"",acceptable:"",explanation:""}}
+function questionCard(q,i){
+  return '<div class="q-card q-card-edit" data-index="'+i+'"><div class="q-head"><span class="q-num">ЗАДАНИЕ '+(i+1)+'</span><button class="btn small danger" type="button" data-remove-q="'+i+'">Удалить</button></div><div class="form-grid"><div class="field"><label>Тип задания</label><select class="q-type"><option value="choice" '+(q.type==="choice"?"selected":"")+'>Выбрать вариант ответа</option><option value="gap" '+(q.type==="gap"?"selected":"")+'>Вписать слово</option><option value="sentence" '+(q.type==="sentence"?"selected":"")+'>Написать предложение</option></select></div><div class="field"><label>Баллы</label><input class="q-points" type="number" min="1" value="'+esc(q.points||1)+'"></div></div><div class="field"><label>Формулировка</label><textarea class="q-prompt" required placeholder="Например: I have ___ apple.">'+esc(q.prompt)+'</textarea></div><div class="field q-options-wrap '+(q.type==="choice"?"":"hidden")+'"><label>Варианты ответа (каждый с новой строки)</label><textarea class="q-options" placeholder="a&#10;an&#10;the">'+esc((q.options||[]).join("\n"))+'</textarea></div><div class="form-grid"><div class="field"><label>Правильный ответ</label><input class="q-answer" value="'+esc(q.answer||"")+'" placeholder="Ответ"></div><div class="field"><label>Допустимые варианты (через |)</label><input class="q-acceptable" value="'+esc(q.acceptable||"")+'" placeholder="например: an | one"></div></div><div class="field"><label>Пояснение (необязательно)</label><input class="q-explanation" value="'+esc(q.explanation||"")+'" placeholder="Короткое объяснение для проверки"></div></div>';
+}
+function renderQuestionEditor(){
+  const root=document.getElementById("questionEditor");if(!root)return;
+  root.innerHTML=builderQuestions.map(questionCard).join("");
+  root.querySelectorAll(".q-type").forEach(sel=>sel.onchange=()=>{const card=sel.closest(".q-card-edit");card.querySelector(".q-options-wrap").classList.toggle("hidden",sel.value!=="choice")});
+  root.querySelectorAll("[data-remove-q]").forEach(b=>b.onclick=()=>{builderQuestions.splice(Number(b.dataset.removeQ),1);if(!builderQuestions.length)builderQuestions.push(blankQuestion());renderQuestionEditor()});
+}
+function openAssignmentBuilder(){
+  builderQuestions=[blankQuestion()];
+  const students=teacherData.students;
+  const body='<form id="assignmentForm"><div class="form-grid"><div class="field"><label>Название домашней работы</label><input id="aTitle" required placeholder="Например, Articles — Lesson 1–4"></div><div class="field"><label>Срок выполнения</label><input id="aDue" type="datetime-local"></div></div><div class="field"><label>Комментарий ученикам (необязательно)</label><textarea id="aDescription" placeholder="Что нужно повторить и на что обратить внимание"></textarea></div><div class="panel-head" style="margin-top:18px"><div><div class="panel-title">Кому назначить</div><div class="small-text muted">Можно выбрать нескольких учеников</div></div></div><div class="checkbox-grid">'+(students.length?students.map(s=>'<label class="check-card"><input type="checkbox" class="recipient-check" value="'+s.id+'"> '+esc(s.name)+(s.profile_id?'':' · ожидает вход')+'</label>').join(""):'<div class="small-text muted">Сначала добавь учеников</div>')+'</div><div class="panel-head" style="margin-top:22px"><div><div class="panel-title">Задания</div><div class="small-text muted">Комбинируй разные форматы в одной работе</div></div><label class="btn small soft" for="importFile">⇧ Загрузить файл</label><input id="importFile" type="file" accept=".json,application/json" class="hidden"></div><div id="importStatus" class="small-text muted" style="margin-bottom:10px">Импорт JSON по шаблону klass-homework v1. Ключи ответов проверяются перед добавлением.</div><div id="questionEditor"></div><button type="button" class="btn block" id="addQuestion">＋ Добавить задание</button><div class="modal-foot"><button type="button" class="btn" data-close>Отмена</button><button type="submit" class="btn" data-status="draft">Сохранить черновик</button><button type="submit" class="btn primary" data-status="published">Выдать ученикам</button></div></form>';
+  openModal("Новая домашняя работа",body,{large:true});renderQuestionEditor();
+  modalRoot.querySelector("[data-close]").onclick=closeModal;
+  document.getElementById("addQuestion").onclick=()=>{builderQuestions.push(blankQuestion());renderQuestionEditor()};
+  document.getElementById("importFile").onchange=async e=>{
+    const file=e.target.files?.[0];if(!file)return;const label=document.getElementById("importStatus");label.textContent="Читаю файл…";
+    try{const qs=await importQuestions(file);if(!qs.length)throw new Error("Не удалось распознать задания. Проверь структуру файла.");builderQuestions=qs;renderQuestionEditor();const answerCount=qs.filter(q=>String(q.answer||"").trim()).length;
+      const typeCounts=qs.reduce((acc,q)=>(acc[q.type]=(acc[q.type]||0)+1,acc),{});
+      label.textContent="Импортировано: "+qs.length+" · ответы: "+answerCount+"/"+qs.length+" · choice: "+(typeCounts.choice||0)+" · gap: "+(typeCounts.gap||0)+" · sentence: "+(typeCounts.sentence||0);;notify("Файл обработан")}
+    catch(err){label.textContent=err.message||"Не получилось прочитать файл";fail(err)}
+  };
+  document.getElementById("assignmentForm").onsubmit=async e=>{
+    e.preventDefault();const submitter=e.submitter;const status=submitter?.dataset.status||"published";const f=e.currentTarget;setBusy(f,true);
+    try{
+      const title=document.getElementById("aTitle").value.trim();
+      const due=document.getElementById("aDue").value;
+      const description=document.getElementById("aDescription").value.trim();
+      const recipients=[...document.querySelectorAll(".recipient-check:checked")].map(x=>x.value);
+      const questions=[...document.querySelectorAll(".q-card-edit")].map(card=>({
+        question_type:card.querySelector(".q-type").value,prompt:card.querySelector(".q-prompt").value.trim(),
+        points:Number(card.querySelector(".q-points").value)||1,
+        options:card.querySelector(".q-type").value==="choice"?card.querySelector(".q-options").value.split("\n").map(x=>x.trim()).filter(Boolean):[],
+        answer:card.querySelector(".q-answer").value.trim(),
+        acceptable:card.querySelector(".q-acceptable").value.split("|").map(x=>x.trim()).filter(Boolean),
+        explanation:card.querySelector(".q-explanation").value.trim()
+      }));
+      if(!questions.length||questions.some(q=>!q.prompt))throw new Error("Заполни формулировки всех заданий");
+      if(status==="published"&&!recipients.length)throw new Error("Выбери хотя бы одного ученика");
+      const ar=await db.from("assignments").insert({teacher_id:user.id,title,description,due_at:due?new Date(due).toISOString():null,status}).select("*").single();if(ar.error)throw ar.error;
+      if(recipients.length){const rr=await db.from("assignment_students").insert(recipients.map(student_id=>({assignment_id:ar.data.id,student_id})));if(rr.error)throw rr.error}
+      for(let i=0;i<questions.length;i++){
+        const q=questions[i];const qr=await db.from("questions").insert({assignment_id:ar.data.id,position:i+1,question_type:q.question_type,prompt:q.prompt,options:q.options,points:q.points}).select("id").single();if(qr.error)throw qr.error;
+        const key=await db.from("question_keys").insert({question_id:qr.data.id,correct_answer:q.answer? q.answer:null,acceptable_answers:q.acceptable,explanation:q.explanation});if(key.error)throw key.error;
+      }
+      closeModal();await loadTeacherData();activeTab="homeworks";renderTeacher();notify(status==="published"?"Домашняя работа выдана":"Черновик сохранён");
+    }catch(err){fail(err)}finally{setBusy(f,false)}
+  };
+}
+
+function parseCsvLine(line){
+  const out=[];let cur="",quoted=false;
+  for(let i=0;i<line.length;i++){const c=line[i];if(c==='"'&&line[i+1]==='"'&&quoted){cur+='"';i++}else if(c==='"'){quoted=!quoted}else if(c===","&&!quoted){out.push(cur);cur=""}else if(c===";"&&!quoted){out.push(cur);cur=""}else cur+=c}
+  out.push(cur);return out;
+}
+function mapImportedRow(row){
+  const get=(...keys)=>{for(const k of keys){const key=Object.keys(row).find(x=>x.toLowerCase().trim()===k);if(key!==undefined)return row[key]}return ""};
+  const prompt=String(get("prompt","question","задание","вопрос","text","предложение")||"").trim();
+  if(!prompt)return null;
+  let type=String(get("type","question_type","тип")||"").toLowerCase();
+  const rawOpts=get("options","choices","варианты");
+  let options=Array.isArray(rawOpts)?rawOpts:String(rawOpts||"").split(/[|;\n]/).map(x=>x.trim()).filter(Boolean);
+  if(type.includes("choice")||type.includes("выбор")||options.length>1)type="choice";else if(type.includes("gap")||type.includes("word")||type.includes("встав")||prompt.includes("___")||prompt.includes("____"))type="gap";else type="sentence";
+  return {type,prompt,options,answer:String(get("answer","correct_answer","ответ","правильный ответ")||"").trim(),acceptable:String(get("acceptable_answers","acceptable","допустимые ответы")||""),explanation:String(get("explanation","пояснение")||""),points:Number(get("points","баллы")||1)};
+}
+async function importQuestions(file) {
+  if (!file || typeof file.text !== "function") {
+    throw new Error("Не удалось прочитать файл. Выбери JSON-файл по шаблону «Класс».");
+  }
+  if (file.name && !/\\.json$/i.test(file.name)) {
+    throw new Error("Сейчас надёжный импорт по шаблону поддерживает JSON-файлы (.json).");
+  }
+  const raw = (await file.text()).replace(/^\\uFEFF/, "").trim();
+  if (!raw) throw new Error("Файл пустой.");
+  let data;
+  try {
+    data = JSON.parse(raw);
+  } catch (error) {
+    throw new Error("Некорректный JSON: " + error.message);
+  }
+  const imported = importFromJson(data);
+  if (!Array.isArray(imported) || !imported.length) {
+    throw new Error("В файле не найдено ни одного задания.");
+  }
+  const missing = imported
+    .map((question, index) => String(question.answer || "").trim() ? null : index + 1)
+    .filter(Boolean);
+  if (missing.length) {
+    throw new Error("Нет правильных ответов в заданиях: " + missing.join(", ") + ". Проверь correct_option / correct_answer.");
+  }
+  const titleField = document.getElementById("aTitle");
+  const descriptionField = document.getElementById("aDescription");
+  if (titleField && typeof data.title === "string" && data.title.trim()) {
+    titleField.value = data.title.trim();
+  }
+  if (descriptionField && typeof data.description === "string") {
+    descriptionField.value = data.description;
+  }
+  return imported;
+}
+
+function importFromJson(data) {
+  const isStandard = data && !Array.isArray(data) && data.format === "klass-homework";
+  if (isStandard) {
+    if (data.version !== 1) throw new Error('Неподдерживаемая версия шаблона. Нужна version: 1.');
+    if (typeof data.title !== "string" || !data.title.trim()) throw new Error('В JSON не заполнено название "title".');
+    if (!Array.isArray(data.questions) || !data.questions.length) throw new Error('В JSON отсутствует массив "questions".');
+    if (data.questions.length > 200) throw new Error('В одном файле может быть не более 200 вопросов.');
+    return data.questions.map((r, i) => {
+      const n = i + 1;
+      if (!r || typeof r !== "object" || Array.isArray(r)) throw new Error("Вопрос " + n + ": неверная структура.");
+      const type = String(r.type || "").trim().toLowerCase();
+      const prompt = String(r.prompt || "").trim();
+      if (!prompt) throw new Error("Вопрос " + n + ": пустое поле prompt.");
+      if (!["choice", "gap", "sentence"].includes(type)) throw new Error("Вопрос " + n + ": неизвестный тип " + type + ".");
+      const points = r.points === undefined ? 1 : Number(r.points);
+      if (!Number.isFinite(points) || points <= 0 || points > 100) throw new Error("Вопрос " + n + ": points должен быть числом от 0 до 100.");
+      let options = [];
+      let answer = "";
+      let acceptable = [];
+      if (type === "choice") {
+        if (!Array.isArray(r.options) || r.options.length < 2 || r.options.length > 6 || r.options.some(v => typeof v !== "string" || !v.trim())) {
+          throw new Error("Вопрос " + n + ": choice требует от 2 до 6 непустых вариантов в options.");
+        }
+        options = r.options.map(v => v.trim());
+        const letter = String(r.correct_option || "").trim().toUpperCase();
+        if (letter) {
+          if (!/^[A-F]$/.test(letter)) throw new Error("Вопрос " + n + ': correct_option должен быть буквой A, B, C, D, E или F.');
+          const answerIndex = letter.charCodeAt(0) - 65;
+          if (answerIndex >= options.length) throw new Error("Вопрос " + n + ": correct_option указывает на отсутствующий вариант.");
+          answer = options[answerIndex];
+        } else {
+          const directAnswer = String(r.correct_answer || r.answer || "").trim();
+          if (!directAnswer) throw new Error("Вопрос " + n + ": не указан correct_option или correct_answer.");
+          const textOption = options.find(option => option.toLowerCase() === directAnswer.toLowerCase());
+          if (textOption !== undefined) {
+            answer = textOption;
+          } else if (/^[A-F]$/.test(directAnswer.toUpperCase()) && directAnswer.toUpperCase().charCodeAt(0) - 65 < options.length) {
+            answer = options[directAnswer.toUpperCase().charCodeAt(0) - 65];
+          } else {
+            throw new Error("Вопрос " + n + ": correct_answer не совпадает ни с одним вариантом.");
+          }
+        }
+        acceptable = [answer];
+        if (Array.isArray(r.acceptable_answers)) acceptable = acceptable.concat(r.acceptable_answers.filter(v => typeof v === "string" && v.trim()).map(v => v.trim()));
+      } else {
+        answer = String(r.correct_answer || r.answer || "").trim();
+        if (!answer) throw new Error("Вопрос " + n + ": не заполнено поле correct_answer.");
+        if (r.acceptable_answers !== undefined && !Array.isArray(r.acceptable_answers)) {
+          throw new Error("Вопрос " + n + ": acceptable_answers должен быть массивом строк.");
+        }
+        acceptable = [answer].concat((r.acceptable_answers || []).filter(v => typeof v === "string" && v.trim()).map(v => v.trim()));
+      }
+      acceptable = [...new Set(acceptable)];
+      return {
+        type,
+        prompt,
+        options,
+        answer,
+        acceptable: acceptable.join(" | "),
+        explanation: typeof r.explanation === "string" ? r.explanation : "",
+        points
+      };
+    });
+  }
+
+  /* Legacy JSON files keep their previous import behaviour. */
+  const rows = Array.isArray(data) ? data : (data.questions || data.tasks || data.items || []);
+  return rows.map(r => {
+    const row = {
+      ...r,
+      prompt: r.prompt || r.question || r.text || r.task,
+      answer: r.answer || r.correct_answer || r.correctAnswer,
+      options: r.options || r.choices || r.answers,
+      type: r.type || r.question_type
+    };
+    return mapImportedRow(row);
+  }).filter(Boolean);
+}
+
+async function openAssignmentDetails(id){
+  const a=teacherData.assignments.find(x=>x.id===id);if(!a)return;
+  const recipients=teacherData.recipients.filter(r=>r.assignment_id===id);
+  const qs=teacherData.questions.filter(q=>q.assignment_id===id);
+  let body='<div class="small-text muted">'+esc(a.description||"Без комментария")+'</div><div class="notice">'+qs.length+' заданий · '+recipients.length+' учеников · срок: '+dateText(a.due_at)+'</div><div class="panel-title" style="margin:15px 0 10px">Прогресс учеников</div>';
+  body+=recipients.map(r=>{
+    const s=teacherData.students.find(x=>x.id===r.student_id);if(!s)return "";
+    const p=getStudentProgress(id,s.id);
+    const label=p.submission?.status==="checked"?"Проверено":p.submission?.status==="submitted"?"На проверке":p.percent===100?"Все ответы внесены":p.done?"В процессе":"Не начато";
+    return '<div class="q-card"><div class="panel-head"><div><div class="row-title">'+esc(s.name)+'</div><div class="row-sub">'+p.done+' из '+p.total+' заданий · '+label+'</div></div><div class="row-actions"><b>'+p.percent+'%</b>'+(p.submission?'<button class="btn small primary" data-review="'+s.id+'">Проверить</button>':'')+'</div></div><div class="progress"><span style="width:'+p.percent+'%"></span></div></div>';
+  }).join("");
+  if(!recipients.length)body+='<div class="empty">Эта работа ещё никому не назначена</div>';
+  body+='<div class="panel-title" style="margin:18px 0 10px">Содержание</div>'+qs.map((q,i)=>'<div class="student-question"><div class="small-text muted">Задание '+(i+1)+' · '+({choice:"Выбор ответа",gap:"Вписать слово",sentence:"Написать предложение"}[q.question_type])+'</div><h4>'+esc(q.prompt)+'</h4></div>').join("");
+  openModal(esc(a.title),body,{large:true});
+  modalRoot.querySelectorAll("[data-review]").forEach(b=>b.onclick=()=>openReview(id,b.dataset.review));
+}
+async function openReview(assignmentId,studentId){
+  const a=teacherData.assignments.find(x=>x.id===assignmentId),s=teacherData.students.find(x=>x.id===studentId);
+  const p=getStudentProgress(assignmentId,studentId);if(!p.submission){notify("Ученик ещё не начал работу");return}
+  const questions=teacherData.questions.filter(q=>q.assignment_id===assignmentId);
+  const [keysRes,answersRes]=await Promise.all([
+    db.from("question_keys").select("*").in("question_id",questions.map(q=>q.id)),
+    db.from("answers").select("*").eq("submission_id",p.submission.id)
+  ]);
+  if(keysRes.error)throw keysRes.error;if(answersRes.error)throw answersRes.error;
+  const keys=keysRes.data||[],answers=answersRes.data||[];
+  const body='<div class="notice">Ответы ученика: '+esc(s.name)+'. Отметь правильность каждого ответа и добавь комментарии, затем сохрани проверку.</div><form id="reviewForm">'+questions.map((q,i)=>{
+    const an=answers.find(x=>x.question_id===q.id),key=keys.find(x=>x.question_id===q.id);
+    return '<div class="student-question"><div class="small-text muted">Задание '+(i+1)+' · '+esc(({choice:"Выбор ответа",gap:"Вписать слово",sentence:"Предложение"}[q.question_type]))+'</div><h4>'+esc(q.prompt)+'</h4><div class="answer-display">Ответ ученика: '+esc(an?responseText(an.response):"Нет ответа")+'</div><div class="answer-display" style="margin-top:7px">Ключ: '+esc(key?responseText(key.correct_answer):"Не задан")+(key?.acceptable_answers?.length?" · допустимо: "+esc(key.acceptable_answers.join(", ")):"")+'</div><label class="check-card" style="margin-top:9px"><input type="checkbox" class="grade-correct" data-qid="'+q.id+'" '+(an?.is_correct===true?"checked":"")+'> Ответ засчитан ('+q.points+' б.)</label><div class="field" style="margin-top:9px"><label>Комментарий</label><input class="grade-feedback" data-qid="'+q.id+'" value="'+esc(an?.teacher_feedback||"")+'" placeholder="Комментарий ученику"></div></div>';
+  }).join("")+'<div class="field"><label>Общий комментарий</label><textarea id="overallFeedback" placeholder="Что получилось хорошо и что повторить">'+esc(p.submission.teacher_feedback||"")+'</textarea></div><div class="modal-foot"><button type="button" class="btn" data-close>Закрыть</button><button type="submit" class="btn primary">Сохранить проверку</button></div></form>';
+  openModal("Проверка: "+esc(s.name),body,{large:true});
+  modalRoot.querySelector("[data-close]").onclick=()=>openAssignmentDetails(assignmentId);
+  document.getElementById("reviewForm").onsubmit=async e=>{
+    e.preventDefault();const f=e.currentTarget;setBusy(f,true);
+    try{
+      let score=0;
+      for(const q of questions){
+        const an=answers.find(x=>x.question_id===q.id);if(!an)continue;
+        const yes=!!modalRoot.querySelector('[data-qid="'+q.id+'"].grade-correct')?.checked;
+        const feedback=modalRoot.querySelector('[data-qid="'+q.id+'"].grade-feedback')?.value||"";
+        const up=await db.from("answers").update({is_correct:yes,teacher_feedback:feedback}).eq("id",an.id);if(up.error)throw up.error;
+        if(yes)score+=Number(q.points)||1;
+      }
+      const sub=await db.from("submissions").update({status:"checked",score,teacher_feedback:document.getElementById("overallFeedback").value,checked_at:new Date().toISOString()}).eq("id",p.submission.id);if(sub.error)throw sub.error;
+      closeModal();await loadTeacherData();renderTeacher();notify("Проверка сохранена. Баллы: "+score);
+    }catch(err){fail(err)}finally{setBusy(f,false)}
+  };
+}
+
+function renderStudent(){
+  const st=studentData.student;
+  app.innerHTML='<div class="app-shell"><aside class="sidebar glass"><div class="brand"><div class="brand-mark">К</div><div><div class="brand-name">КЛАСС</div><div class="brand-sub">STUDENT SPACE</div></div></div><div class="nav-label">МОЁ ОБУЧЕНИЕ</div><nav class="nav"><button class="active"><span class="nav-ico">▤</span>Домашние задания</button></nav><div class="side-bottom"><div class="side-note">Выполняй задания в своём темпе. Прогресс сохраняется в твоём аккаунте.</div><div class="profile-chip"><div class="avatar">'+esc((st.name||"У").slice(0,1).toUpperCase())+'</div><div><div class="profile-name">'+esc(st.name)+'</div><div class="profile-role">Ученик</div></div></div></div></aside><main class="main"><div class="main-content"><header class="topbar"><div><div class="eyebrow">МОЙ КАБИНЕТ</div><h1 class="page-title">Привет, '+esc(st.name.split(" ")[0])+'!</h1></div><div class="top-actions"><button class="btn" id="studentLogout">Выйти</button></div></header><section id="studentContent"></section></div></main></div>';
+  document.getElementById("studentLogout").onclick=async()=>{await db.auth.signOut();session=null;user=null;profile=null;renderAuth()};
+  const root=document.getElementById("studentContent");
+  const pending=studentData.assignments.filter(a=>a.status==="published");
+  const done=studentData.submissions.filter(s=>s.status==="checked").length;
+  const waiting=studentData.submissions.filter(s=>s.status==="submitted").length;
+  root.innerHTML='<div class="grid stats"><div class="stat glass"><div class="stat-label">МОИ ДОМАШНИЕ РАБОТЫ</div><div class="stat-value">'+pending.length+'</div><div class="stat-foot">назначено преподавателем</div></div><div class="stat glass"><div class="stat-label">ПРОВЕРЕНО</div><div class="stat-value">'+done+'</div><div class="stat-foot">работ с результатом</div></div><div class="stat glass"><div class="stat-label">НА ПРОВЕРКЕ</div><div class="stat-value">'+waiting+'</div><div class="stat-foot">отправлено преподавателю</div></div><div class="stat glass"><div class="stat-label">ПРОФИЛЬ</div><div class="stat-value">✓</div><div class="stat-foot">аккаунт подключён</div></div></div><section class="panel glass"><div class="panel-head"><div><div class="panel-title">Мои задания</div><div class="small-text muted">Открой домашнюю работу, чтобы продолжить</div></div></div><div class="assignment-list">'+(pending.length?pending.map(a=>{
+    const q=studentData.questions.filter(x=>x.assignment_id===a.id),sub=studentData.submissions.find(x=>x.assignment_id===a.id);
+    const ans=sub?studentData.answers.filter(x=>x.submission_id===sub.id):[];
+    const doneCount=ans.filter(x=>responseText(x.response).trim()).length;const percent=q.length?Math.round(doneCount/q.length*100):0;
+    const status=sub?.status==="checked"?"Проверено":sub?.status==="submitted"?"На проверке":percent===100?"Готово к отправке":percent?"В процессе":"Не начато";
+    return '<div class="assignment-row"><div class="row-main"><div class="row-title">'+esc(a.title)+'</div><div class="row-sub">'+q.length+' заданий · Срок: '+dateText(a.due_at)+' · '+status+'</div><div class="progress" style="margin-top:9px"><span style="width:'+percent+'%"></span></div></div><b>'+percent+'%</b><button class="btn small primary" data-student-open="'+a.id+'">'+(sub?.status==="checked"?"Результат":"Открыть")+'</button></div>';
+  }).join(""):'<div class="empty"><div class="empty-ico">✦</div>Пока нет домашних заданий.<br>Когда преподаватель выдаст работу, она появится здесь.</div>')+'</div></section>';
+  root.querySelectorAll("[data-student-open]").forEach(b=>b.onclick=()=>openStudentAssignment(b.dataset.studentOpen));
+}
+async function openStudentAssignment(id){
+  const a=studentData.assignments.find(x=>x.id===id);
+  const questions=studentData.questions.filter(q=>q.assignment_id===id);
+  const sub=studentData.submissions.find(s=>s.assignment_id===id);
+  const answers=sub?studentData.answers.filter(x=>x.submission_id===sub.id):[];
+  const responses={};answers.forEach(x=>responses[x.question_id]=responseText(x.response));
+  const body='<div class="notice">'+esc(a.description||"Внимательно прочитай задания и отправь ответы преподавателю.")+'<br>Вопросов: '+questions.length+' · Срок: '+dateText(a.due_at)+'</div><form id="studentAnswerForm">'+questions.map((q,i)=>{
+    const existing=responses[q.id]||"";
+    let input="";
+    if(q.question_type==="choice")input='<div class="choice-list">'+(q.options||[]).map(opt=>'<label class="choice-option"><input type="radio" name="ans-'+q.id+'" value="'+esc(opt)+'" '+(existing===opt?"checked":"")+'> '+esc(opt)+'</label>').join("")+'</div>';
+    else if(q.question_type==="gap")input='<input class="control response-input" data-qid="'+q.id+'" value="'+esc(existing)+'" placeholder="Впиши слово">';
+    else input='<textarea class="control response-input" data-qid="'+q.id+'" rows="3" placeholder="Напиши предложение">'+esc(existing)+'</textarea>';
+    return '<div class="student-question"><div class="small-text muted">ЗАДАНИЕ '+(i+1)+' · '+({choice:"ВЫБЕРИ ОТВЕТ",gap:"ВПИШИ СЛОВО",sentence:"НАПИШИ ПРЕДЛОЖЕНИЕ"}[q.question_type])+'</div><h4>'+esc(q.prompt)+'</h4>'+input+'</div>';
+  }).join("")+'<div class="modal-foot"><button type="button" class="btn" data-close>Закрыть</button><button type="submit" class="btn">Сохранить</button><button type="button" class="btn primary" id="submitHomework">Отправить преподавателю</button></div></form>';
+  openModal(esc(a.title),body,{large:true});
+  modalRoot.querySelector("[data-close]").onclick=closeModal;
+  const form=document.getElementById("studentAnswerForm");
+  function collect(){const out={};questions.forEach(q=>{if(q.question_type==="choice"){const v=form.querySelector('input[name="ans-'+q.id+'"]:checked');out[q.id]=v?v.value:""}else{out[q.id]=form.querySelector('[data-qid="'+q.id+'"]')?.value||""}});return out}
+  async function saveAnswers(){const values=collect();for(const q of questions){if(!values[q.id].trim())continue;const {error}=await db.rpc("save_answer",{p_assignment_id:id,p_question_id:q.id,p_response:values[q.id]});if(error)throw error}return values}
+  form.onsubmit=async e=>{e.preventDefault();const f=e.currentTarget;setBusy(f,true);try{await saveAnswers();await loadStudentData();notify("Ответы сохранены")}catch(err){fail(err)}finally{setBusy(f,false)}};
+  document.getElementById("submitHomework").onclick=async()=>{try{await saveAnswers();const {error}=await db.rpc("submit_assignment",{p_assignment_id:id});if(error)throw error;closeModal();await loadStudentData();renderStudent();notify("Домашняя работа отправлена преподавателю")}catch(err){fail(err)}};
+}
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-close]");if(b)closeModal()});
+try{
+  const {data:{session:current}}=await db.auth.getSession();session=current;user=current?.user||null;
+  if(session)await boot();else renderAuth();
+}catch(err){console.error(err);renderAuth();notify(err.message||"Не удалось подключиться к базе","error")}
+db.auth.onAuthStateChange(async(event,newSession)=>{
+  if(event==="SIGNED_OUT"){session=null;user=null;profile=null;renderAuth()}
+  else if(event==="SIGNED_IN"||event==="TOKEN_REFRESHED"){session=newSession;user=newSession?.user||null;try{await boot()}catch(err){fail(err)}}
+});
+</script>
+</body>
+</html>
